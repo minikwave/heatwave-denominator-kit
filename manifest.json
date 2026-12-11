@@ -1,0 +1,14 @@
+{
+  "heatwave_commit": "9520f07a6d2ad51b64463fa29e48b173198db182",
+  "source_fingerprints": {
+    "packages/backtest/outcome.py": "3174f33d467b15597d6f750b763310de87de8dcdb82b1b3970f9a088d0800507",
+    "packages/backtest/maturity.py": "a56228ee9aad59d9f402fa937d9397863eaaaea3ff7744ae68bd2236f7fec156",
+    "packages/chart_core/context.py": "a43334785f26adf7899108632f23c874541f9869f58548d2e115c0183b40104a"
+  },
+  "ohlc_fingerprints": {
+    "controlled": "304cc51028da90e3bbf9d2a242e99f417dea646d106ede84ebd2c6867a97423b",
+    "GOOG": "40d79240ca9a37aa6146eb55bf079f9d59bcda41b180e313b3edafb0c8386864",
+    "flat": "aa210bdbcf4ab5b9a30926a011446e785e01edcd0360a13d0d5545c073ddf293"
+  },
+  "observed_sha256": "b3915f8c14fa37027b03592faaa748109b6064d4c3b6ce8109ea67265125b664"
+}

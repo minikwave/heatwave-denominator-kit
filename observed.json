@@ -1,0 +1,386 @@
+{
+  "controlled": {
+    "early_cut": {
+      "heatwave": {
+        "A": {
+          "status": "time_exit",
+          "entry": 100.0,
+          "exit": 104.0,
+          "pnl": 4.0
+        },
+        "B": {
+          "status": "time_exit",
+          "entry": 104.0,
+          "exit": 101.0,
+          "pnl": -2.88
+        },
+        "C": {
+          "status": "take_profit",
+          "entry": 100.0,
+          "exit": 106.0,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "censored",
+          "entry": 104.0,
+          "exit": null,
+          "pnl": null
+        }
+      },
+      "finalize": {
+        "A": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 104.0,
+          "pnl": 4.0
+        },
+        "B": {
+          "status": "closed",
+          "entry": 104.0,
+          "exit": 101.0,
+          "pnl": -2.8846
+        },
+        "C": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 106.0,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "closed",
+          "entry": 104.0,
+          "exit": 104.0,
+          "pnl": 0.0
+        }
+      }
+    },
+    "cut": {
+      "heatwave": {
+        "A": {
+          "status": "time_exit",
+          "entry": 100.0,
+          "exit": 104.0,
+          "pnl": 4.0
+        },
+        "B": {
+          "status": "time_exit",
+          "entry": 104.0,
+          "exit": 101.0,
+          "pnl": -2.88
+        },
+        "C": {
+          "status": "take_profit",
+          "entry": 100.0,
+          "exit": 106.0,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "censored",
+          "entry": 104.0,
+          "exit": null,
+          "pnl": null
+        }
+      },
+      "finalize": {
+        "A": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 104.0,
+          "pnl": 4.0
+        },
+        "B": {
+          "status": "closed",
+          "entry": 104.0,
+          "exit": 101.0,
+          "pnl": -2.8846
+        },
+        "C": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 106.0,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "closed",
+          "entry": 104.0,
+          "exit": 103.0,
+          "pnl": -0.9615
+        }
+      }
+    },
+    "extended": {
+      "heatwave": {
+        "A": {
+          "status": "time_exit",
+          "entry": 100.0,
+          "exit": 104.0,
+          "pnl": 4.0
+        },
+        "B": {
+          "status": "time_exit",
+          "entry": 104.0,
+          "exit": 101.0,
+          "pnl": -2.88
+        },
+        "C": {
+          "status": "take_profit",
+          "entry": 100.0,
+          "exit": 106.0,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "time_exit",
+          "entry": 104.0,
+          "exit": 107.0,
+          "pnl": 2.88
+        }
+      },
+      "finalize": {
+        "A": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 104.0,
+          "pnl": 4.0
+        },
+        "B": {
+          "status": "closed",
+          "entry": 104.0,
+          "exit": 101.0,
+          "pnl": -2.8846
+        },
+        "C": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 106.0,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "closed",
+          "entry": 104.0,
+          "exit": 107.0,
+          "pnl": 2.8846
+        }
+      }
+    }
+  },
+  "GOOG": {
+    "early_cut": {
+      "heatwave": {
+        "A": {
+          "status": "time_exit",
+          "entry": 108.31,
+          "exit": 107.91,
+          "pnl": -0.37
+        },
+        "B": {
+          "status": "time_exit",
+          "entry": 102.01,
+          "exit": 100.01,
+          "pnl": -1.96
+        },
+        "C": {
+          "status": "censored",
+          "entry": 102.31,
+          "exit": null,
+          "pnl": null
+        },
+        "D": {
+          "status": "censored",
+          "entry": 105.33,
+          "exit": null,
+          "pnl": null
+        }
+      },
+      "finalize": {
+        "A": {
+          "status": "closed",
+          "entry": 108.31,
+          "exit": 107.91,
+          "pnl": -0.3693
+        },
+        "B": {
+          "status": "closed",
+          "entry": 102.01,
+          "exit": 100.01,
+          "pnl": -1.9606
+        },
+        "C": {
+          "status": "closed",
+          "entry": 102.31,
+          "exit": 105.33,
+          "pnl": 2.9518
+        },
+        "D": {
+          "status": "closed",
+          "entry": 105.33,
+          "exit": 105.33,
+          "pnl": 0.0
+        }
+      }
+    },
+    "cut": {
+      "heatwave": {
+        "A": {
+          "status": "time_exit",
+          "entry": 108.31,
+          "exit": 107.91,
+          "pnl": -0.37
+        },
+        "B": {
+          "status": "time_exit",
+          "entry": 102.01,
+          "exit": 100.01,
+          "pnl": -1.96
+        },
+        "C": {
+          "status": "take_profit",
+          "entry": 102.31,
+          "exit": 108.4486,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "take_profit",
+          "entry": 105.33,
+          "exit": 111.6498,
+          "pnl": 6.0
+        }
+      },
+      "finalize": {
+        "A": {
+          "status": "closed",
+          "entry": 108.31,
+          "exit": 107.91,
+          "pnl": -0.3693
+        },
+        "B": {
+          "status": "closed",
+          "entry": 102.01,
+          "exit": 100.01,
+          "pnl": -1.9606
+        },
+        "C": {
+          "status": "closed",
+          "entry": 102.31,
+          "exit": 108.44860000000001,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "closed",
+          "entry": 105.33,
+          "exit": 111.6498,
+          "pnl": 6.0
+        }
+      }
+    },
+    "extended": {
+      "heatwave": {
+        "A": {
+          "status": "time_exit",
+          "entry": 108.31,
+          "exit": 107.91,
+          "pnl": -0.37
+        },
+        "B": {
+          "status": "time_exit",
+          "entry": 102.01,
+          "exit": 100.01,
+          "pnl": -1.96
+        },
+        "C": {
+          "status": "take_profit",
+          "entry": 102.31,
+          "exit": 108.4486,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "take_profit",
+          "entry": 105.33,
+          "exit": 111.6498,
+          "pnl": 6.0
+        }
+      },
+      "finalize": {
+        "A": {
+          "status": "closed",
+          "entry": 108.31,
+          "exit": 107.91,
+          "pnl": -0.3693
+        },
+        "B": {
+          "status": "closed",
+          "entry": 102.01,
+          "exit": 100.01,
+          "pnl": -1.9606
+        },
+        "C": {
+          "status": "closed",
+          "entry": 102.31,
+          "exit": 108.44860000000001,
+          "pnl": 6.0
+        },
+        "D": {
+          "status": "closed",
+          "entry": 105.33,
+          "exit": 111.6498,
+          "pnl": 6.0
+        }
+      }
+    }
+  },
+  "flat": {
+    "extended": {
+      "heatwave": {
+        "A": {
+          "status": "time_exit",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        },
+        "B": {
+          "status": "time_exit",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        },
+        "C": {
+          "status": "time_exit",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        },
+        "D": {
+          "status": "time_exit",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        }
+      },
+      "finalize": {
+        "A": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        },
+        "B": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        },
+        "C": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        },
+        "D": {
+          "status": "closed",
+          "entry": 100.0,
+          "exit": 100.0,
+          "pnl": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "heatwave_mode": "live",
+  "versions": {
+    "backtrader": "1.9.78.123",
+    "backtesting": "0.6.5",
+    "pandas": "2.2.3",
+    "numpy": "2.2.3",
+    "bokeh": "3.10.2"
+  },
+  "heatwave_commit": "9520f07a6d2ad51b64463fa29e48b173198db182",
+  "totals": [
+    {
+      "dataset": "controlled",
+      "window": "early_cut",
+      "engine": "Heatwave",
+      "included": [
+        "A",
+        "B",
+        "C"
+      ],
+      "denominator": 3,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 66.67
+    },
+    {
+      "dataset": "controlled",
+      "window": "early_cut",
+      "engine": "Backtesting.py",
+      "included": [
+        "A",
+        "B",
+        "C"
+      ],
+      "denominator": 3,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 66.67
+    },
+    {
+      "dataset": "controlled",
+      "window": "early_cut",
+      "engine": "Backtrader",
+      "included": [
+        "A",
+        "B",
+        "C"
+      ],
+      "denominator": 3,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 66.67
+    },
+    {
+      "dataset": "controlled",
+      "window": "early_cut",
+      "engine": "Backtesting.py finalize",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 1,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "controlled",
+      "window": "cut",
+      "engine": "Heatwave",
+      "included": [
+        "A",
+        "B",
+        "C"
+      ],
+      "denominator": 3,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 66.67
+    },
+    {
+      "dataset": "controlled",
+      "window": "cut",
+      "engine": "Backtesting.py",
+      "included": [
+        "A",
+        "B",
+        "C"
+      ],
+      "denominator": 3,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 66.67
+    },
+    {
+      "dataset": "controlled",
+      "window": "cut",
+      "engine": "Backtrader",
+      "included": [
+        "A",
+        "B",
+        "C"
+      ],
+      "denominator": 3,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 66.67
+    },
+    {
+      "dataset": "controlled",
+      "window": "cut",
+      "engine": "Backtesting.py finalize",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "controlled",
+      "window": "extended",
+      "engine": "Heatwave",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 3,
+      "breakeven": 0,
+      "native_wins": 3,
+      "native_win_pct": 75.0
+    },
+    {
+      "dataset": "controlled",
+      "window": "extended",
+      "engine": "Backtesting.py",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 3,
+      "breakeven": 0,
+      "native_wins": 3,
+      "native_win_pct": 75.0
+    },
+    {
+      "dataset": "controlled",
+      "window": "extended",
+      "engine": "Backtrader",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 3,
+      "breakeven": 0,
+      "native_wins": 3,
+      "native_win_pct": 75.0
+    },
+    {
+      "dataset": "controlled",
+      "window": "extended",
+      "engine": "Backtesting.py finalize",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 3,
+      "breakeven": 0,
+      "native_wins": 3,
+      "native_win_pct": 75.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "early_cut",
+      "engine": "Heatwave",
+      "included": [
+        "A",
+        "B"
+      ],
+      "denominator": 2,
+      "strict_wins": 0,
+      "breakeven": 0,
+      "native_wins": 0,
+      "native_win_pct": 0.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "early_cut",
+      "engine": "Backtesting.py",
+      "included": [
+        "A",
+        "B"
+      ],
+      "denominator": 2,
+      "strict_wins": 0,
+      "breakeven": 0,
+      "native_wins": 0,
+      "native_win_pct": 0.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "early_cut",
+      "engine": "Backtrader",
+      "included": [
+        "A",
+        "B"
+      ],
+      "denominator": 2,
+      "strict_wins": 0,
+      "breakeven": 0,
+      "native_wins": 0,
+      "native_win_pct": 0.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "early_cut",
+      "engine": "Backtesting.py finalize",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 1,
+      "breakeven": 1,
+      "native_wins": 1,
+      "native_win_pct": 25.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "cut",
+      "engine": "Heatwave",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "cut",
+      "engine": "Backtesting.py",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "cut",
+      "engine": "Backtrader",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "cut",
+      "engine": "Backtesting.py finalize",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "extended",
+      "engine": "Heatwave",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "extended",
+      "engine": "Backtesting.py",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "extended",
+      "engine": "Backtrader",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "GOOG",
+      "window": "extended",
+      "engine": "Backtesting.py finalize",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 2,
+      "breakeven": 0,
+      "native_wins": 2,
+      "native_win_pct": 50.0
+    },
+    {
+      "dataset": "flat",
+      "window": "extended",
+      "engine": "Heatwave",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 0,
+      "breakeven": 4,
+      "native_wins": 0,
+      "native_win_pct": 0.0
+    },
+    {
+      "dataset": "flat",
+      "window": "extended",
+      "engine": "Backtesting.py",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 0,
+      "breakeven": 4,
+      "native_wins": 0,
+      "native_win_pct": 0.0
+    },
+    {
+      "dataset": "flat",
+      "window": "extended",
+      "engine": "Backtrader",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 0,
+      "breakeven": 4,
+      "native_wins": 4,
+      "native_win_pct": 100.0
+    },
+    {
+      "dataset": "flat",
+      "window": "extended",
+      "engine": "Backtesting.py finalize",
+      "included": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "denominator": 4,
+      "strict_wins": 0,
+      "breakeven": 4,
+      "native_wins": 0,
+      "native_win_pct": 0.0
+    }
+  ]
+}

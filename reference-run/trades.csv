@@ -1,0 +1,113 @@
+dataset,window,end,engine,trade,signal,future_bars,status,entry,exit,pnl_pct,counted
+controlled,early_cut,2025-01-17,Heatwave,A,2025-01-02,15,time_exit,100.0,104.0,4.0,True
+controlled,early_cut,2025-01-17,Heatwave,B,2025-01-08,9,time_exit,104.0,101.0,-2.88,True
+controlled,early_cut,2025-01-17,Heatwave,C,2025-01-15,2,take_profit,100.0,106.0,6.0,True
+controlled,early_cut,2025-01-17,Heatwave,D,2025-01-16,1,censored,104.0,,,False
+controlled,early_cut,2025-01-17,Backtesting.py,A,2025-01-02,15,closed,100.0,104.0,4.0,True
+controlled,early_cut,2025-01-17,Backtesting.py,B,2025-01-08,9,closed,104.0,101.0,-2.8846,True
+controlled,early_cut,2025-01-17,Backtesting.py,C,2025-01-15,2,closed,100.0,106.0,6.0,True
+controlled,early_cut,2025-01-17,Backtesting.py,D,2025-01-16,1,open,104.0,,,False
+controlled,early_cut,2025-01-17,Backtrader,A,2025-01-02,15,closed,100.0,104.0,4.0,True
+controlled,early_cut,2025-01-17,Backtrader,B,2025-01-08,9,closed,104.0,101.0,-2.8846,True
+controlled,early_cut,2025-01-17,Backtrader,C,2025-01-15,2,closed,100.0,106.0,6.0,True
+controlled,early_cut,2025-01-17,Backtrader,D,2025-01-16,1,open,104.0,,,False
+controlled,early_cut,2025-01-17,Backtesting.py finalize,A,2025-01-02,15,closed,100.0,104.0,4.0,True
+controlled,early_cut,2025-01-17,Backtesting.py finalize,B,2025-01-08,9,closed,104.0,101.0,-2.8846,True
+controlled,early_cut,2025-01-17,Backtesting.py finalize,C,2025-01-15,2,closed,100.0,106.0,6.0,True
+controlled,early_cut,2025-01-17,Backtesting.py finalize,D,2025-01-16,1,closed,104.0,104.0,0.0,True
+controlled,cut,2025-01-18,Heatwave,A,2025-01-02,16,time_exit,100.0,104.0,4.0,True
+controlled,cut,2025-01-18,Heatwave,B,2025-01-08,10,time_exit,104.0,101.0,-2.88,True
+controlled,cut,2025-01-18,Heatwave,C,2025-01-15,3,take_profit,100.0,106.0,6.0,True
+controlled,cut,2025-01-18,Heatwave,D,2025-01-16,2,censored,104.0,,,False
+controlled,cut,2025-01-18,Backtesting.py,A,2025-01-02,16,closed,100.0,104.0,4.0,True
+controlled,cut,2025-01-18,Backtesting.py,B,2025-01-08,10,closed,104.0,101.0,-2.8846,True
+controlled,cut,2025-01-18,Backtesting.py,C,2025-01-15,3,closed,100.0,106.0,6.0,True
+controlled,cut,2025-01-18,Backtesting.py,D,2025-01-16,2,open,104.0,,,False
+controlled,cut,2025-01-18,Backtrader,A,2025-01-02,16,closed,100.0,104.0,4.0,True
+controlled,cut,2025-01-18,Backtrader,B,2025-01-08,10,closed,104.0,101.0,-2.8846,True
+controlled,cut,2025-01-18,Backtrader,C,2025-01-15,3,closed,100.0,106.0,6.0,True
+controlled,cut,2025-01-18,Backtrader,D,2025-01-16,2,open,104.0,,,False
+controlled,cut,2025-01-18,Backtesting.py finalize,A,2025-01-02,16,closed,100.0,104.0,4.0,True
+controlled,cut,2025-01-18,Backtesting.py finalize,B,2025-01-08,10,closed,104.0,101.0,-2.8846,True
+controlled,cut,2025-01-18,Backtesting.py finalize,C,2025-01-15,3,closed,100.0,106.0,6.0,True
+controlled,cut,2025-01-18,Backtesting.py finalize,D,2025-01-16,2,closed,104.0,103.0,-0.9615,True
+controlled,extended,2025-01-21,Heatwave,A,2025-01-02,19,time_exit,100.0,104.0,4.0,True
+controlled,extended,2025-01-21,Heatwave,B,2025-01-08,13,time_exit,104.0,101.0,-2.88,True
+controlled,extended,2025-01-21,Heatwave,C,2025-01-15,6,take_profit,100.0,106.0,6.0,True
+controlled,extended,2025-01-21,Heatwave,D,2025-01-16,5,time_exit,104.0,107.0,2.88,True
+controlled,extended,2025-01-21,Backtesting.py,A,2025-01-02,19,closed,100.0,104.0,4.0,True
+controlled,extended,2025-01-21,Backtesting.py,B,2025-01-08,13,closed,104.0,101.0,-2.8846,True
+controlled,extended,2025-01-21,Backtesting.py,C,2025-01-15,6,closed,100.0,106.0,6.0,True
+controlled,extended,2025-01-21,Backtesting.py,D,2025-01-16,5,closed,104.0,107.0,2.8846,True
+controlled,extended,2025-01-21,Backtrader,A,2025-01-02,19,closed,100.0,104.0,4.0,True
+controlled,extended,2025-01-21,Backtrader,B,2025-01-08,13,closed,104.0,101.0,-2.8846,True
+controlled,extended,2025-01-21,Backtrader,C,2025-01-15,6,closed,100.0,106.0,6.0,True
+controlled,extended,2025-01-21,Backtrader,D,2025-01-16,5,closed,104.0,107.0,2.8846,True
+controlled,extended,2025-01-21,Backtesting.py finalize,A,2025-01-02,19,closed,100.0,104.0,4.0,True
+controlled,extended,2025-01-21,Backtesting.py finalize,B,2025-01-08,13,closed,104.0,101.0,-2.8846,True
+controlled,extended,2025-01-21,Backtesting.py finalize,C,2025-01-15,6,closed,100.0,106.0,6.0,True
+controlled,extended,2025-01-21,Backtesting.py finalize,D,2025-01-16,5,closed,104.0,107.0,2.8846,True
+GOOG,early_cut,2004-09-13,Heatwave,A,2004-08-20,15,time_exit,108.31,107.91,-0.37,True
+GOOG,early_cut,2004-09-13,Heatwave,B,2004-08-30,9,time_exit,102.01,100.01,-1.96,True
+GOOG,early_cut,2004-09-13,Heatwave,C,2004-09-09,2,censored,102.31,,,False
+GOOG,early_cut,2004-09-13,Heatwave,D,2004-09-10,1,censored,105.33,,,False
+GOOG,early_cut,2004-09-13,Backtesting.py,A,2004-08-20,15,closed,108.31,107.91,-0.3693,True
+GOOG,early_cut,2004-09-13,Backtesting.py,B,2004-08-30,9,closed,102.01,100.01,-1.9606,True
+GOOG,early_cut,2004-09-13,Backtesting.py,C,2004-09-09,2,open,102.31,,,False
+GOOG,early_cut,2004-09-13,Backtesting.py,D,2004-09-10,1,open,105.33,,,False
+GOOG,early_cut,2004-09-13,Backtrader,A,2004-08-20,15,closed,108.31,107.91,-0.3693,True
+GOOG,early_cut,2004-09-13,Backtrader,B,2004-08-30,9,closed,102.01,100.01,-1.9606,True
+GOOG,early_cut,2004-09-13,Backtrader,C,2004-09-09,2,open,102.31,,,False
+GOOG,early_cut,2004-09-13,Backtrader,D,2004-09-10,1,open,105.33,,,False
+GOOG,early_cut,2004-09-13,Backtesting.py finalize,A,2004-08-20,15,closed,108.31,107.91,-0.3693,True
+GOOG,early_cut,2004-09-13,Backtesting.py finalize,B,2004-08-30,9,closed,102.01,100.01,-1.9606,True
+GOOG,early_cut,2004-09-13,Backtesting.py finalize,C,2004-09-09,2,closed,102.31,105.33,2.9518,True
+GOOG,early_cut,2004-09-13,Backtesting.py finalize,D,2004-09-10,1,closed,105.33,105.33,0.0,True
+GOOG,cut,2004-09-14,Heatwave,A,2004-08-20,16,time_exit,108.31,107.91,-0.37,True
+GOOG,cut,2004-09-14,Heatwave,B,2004-08-30,10,time_exit,102.01,100.01,-1.96,True
+GOOG,cut,2004-09-14,Heatwave,C,2004-09-09,3,take_profit,102.31,108.4486,6.0,True
+GOOG,cut,2004-09-14,Heatwave,D,2004-09-10,2,take_profit,105.33,111.6498,6.0,True
+GOOG,cut,2004-09-14,Backtesting.py,A,2004-08-20,16,closed,108.31,107.91,-0.3693,True
+GOOG,cut,2004-09-14,Backtesting.py,B,2004-08-30,10,closed,102.01,100.01,-1.9606,True
+GOOG,cut,2004-09-14,Backtesting.py,C,2004-09-09,3,closed,102.31,108.44860000000001,6.0,True
+GOOG,cut,2004-09-14,Backtesting.py,D,2004-09-10,2,closed,105.33,111.6498,6.0,True
+GOOG,cut,2004-09-14,Backtrader,A,2004-08-20,16,closed,108.31,107.91,-0.3693,True
+GOOG,cut,2004-09-14,Backtrader,B,2004-08-30,10,closed,102.01,100.01,-1.9606,True
+GOOG,cut,2004-09-14,Backtrader,C,2004-09-09,3,closed,102.31,108.44860000000001,6.0,True
+GOOG,cut,2004-09-14,Backtrader,D,2004-09-10,2,closed,105.33,111.6498,6.0,True
+GOOG,cut,2004-09-14,Backtesting.py finalize,A,2004-08-20,16,closed,108.31,107.91,-0.3693,True
+GOOG,cut,2004-09-14,Backtesting.py finalize,B,2004-08-30,10,closed,102.01,100.01,-1.9606,True
+GOOG,cut,2004-09-14,Backtesting.py finalize,C,2004-09-09,3,closed,102.31,108.44860000000001,6.0,True
+GOOG,cut,2004-09-14,Backtesting.py finalize,D,2004-09-10,2,closed,105.33,111.6498,6.0,True
+GOOG,extended,2004-09-17,Heatwave,A,2004-08-20,19,time_exit,108.31,107.91,-0.37,True
+GOOG,extended,2004-09-17,Heatwave,B,2004-08-30,13,time_exit,102.01,100.01,-1.96,True
+GOOG,extended,2004-09-17,Heatwave,C,2004-09-09,6,take_profit,102.31,108.4486,6.0,True
+GOOG,extended,2004-09-17,Heatwave,D,2004-09-10,5,take_profit,105.33,111.6498,6.0,True
+GOOG,extended,2004-09-17,Backtesting.py,A,2004-08-20,19,closed,108.31,107.91,-0.3693,True
+GOOG,extended,2004-09-17,Backtesting.py,B,2004-08-30,13,closed,102.01,100.01,-1.9606,True
+GOOG,extended,2004-09-17,Backtesting.py,C,2004-09-09,6,closed,102.31,108.44860000000001,6.0,True
+GOOG,extended,2004-09-17,Backtesting.py,D,2004-09-10,5,closed,105.33,111.6498,6.0,True
+GOOG,extended,2004-09-17,Backtrader,A,2004-08-20,19,closed,108.31,107.91,-0.3693,True
+GOOG,extended,2004-09-17,Backtrader,B,2004-08-30,13,closed,102.01,100.01,-1.9606,True
+GOOG,extended,2004-09-17,Backtrader,C,2004-09-09,6,closed,102.31,108.44860000000001,6.0,True
+GOOG,extended,2004-09-17,Backtrader,D,2004-09-10,5,closed,105.33,111.6498,6.0,True
+GOOG,extended,2004-09-17,Backtesting.py finalize,A,2004-08-20,19,closed,108.31,107.91,-0.3693,True
+GOOG,extended,2004-09-17,Backtesting.py finalize,B,2004-08-30,13,closed,102.01,100.01,-1.9606,True
+GOOG,extended,2004-09-17,Backtesting.py finalize,C,2004-09-09,6,closed,102.31,108.44860000000001,6.0,True
+GOOG,extended,2004-09-17,Backtesting.py finalize,D,2004-09-10,5,closed,105.33,111.6498,6.0,True
+flat,extended,2025-01-21,Heatwave,A,2025-01-02,19,time_exit,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Heatwave,B,2025-01-08,13,time_exit,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Heatwave,C,2025-01-15,6,time_exit,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Heatwave,D,2025-01-16,5,time_exit,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py,A,2025-01-02,19,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py,B,2025-01-08,13,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py,C,2025-01-15,6,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py,D,2025-01-16,5,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtrader,A,2025-01-02,19,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtrader,B,2025-01-08,13,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtrader,C,2025-01-15,6,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtrader,D,2025-01-16,5,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py finalize,A,2025-01-02,19,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py finalize,B,2025-01-08,13,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py finalize,C,2025-01-15,6,closed,100.0,100.0,0.0,True
+flat,extended,2025-01-21,Backtesting.py finalize,D,2025-01-16,5,closed,100.0,100.0,0.0,True

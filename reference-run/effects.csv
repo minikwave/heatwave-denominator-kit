@@ -1,0 +1,15 @@
+dataset,window,rule,wins_before,wins_after,delta_wins,counted_before,counted_after,delta_counted,added_trades,delta_percentage_points
+controlled,early_cut,close open positions at cutoff,2,2,0,3,4,1,D,-16.67
+controlled,early_cut,count breakeven as a win,2,2,0,3,3,0,,0.0
+controlled,cut,close open positions at cutoff,2,2,0,3,4,1,D,-16.67
+controlled,cut,count breakeven as a win,2,2,0,3,3,0,,0.0
+controlled,extended,close open positions at cutoff,3,3,0,4,4,0,,0.0
+controlled,extended,count breakeven as a win,3,3,0,4,4,0,,0.0
+GOOG,early_cut,close open positions at cutoff,0,1,1,2,4,2,"C,D",25.0
+GOOG,early_cut,count breakeven as a win,0,0,0,2,2,0,,0.0
+GOOG,cut,close open positions at cutoff,2,2,0,4,4,0,,0.0
+GOOG,cut,count breakeven as a win,2,2,0,4,4,0,,0.0
+GOOG,extended,close open positions at cutoff,2,2,0,4,4,0,,0.0
+GOOG,extended,count breakeven as a win,2,2,0,4,4,0,,0.0
+flat,extended,close open positions at cutoff,0,0,0,4,4,0,,0.0
+flat,extended,count breakeven as a win,0,4,4,4,4,0,,100.0
