@@ -109,3 +109,11 @@ A strict engine that leaves incomplete positions open should differ from the fin
 first on controlled / early_cut / D. With --flat-is-win the first win-only change is flat / A.
 Check scope, dataset, window, trade ID and the counted flags before comparing percentages.
 Do not submit a private engine, real account identifiers or market data with this example.
+
+## Replaying a pair of synthetic files
+
+Run `python check_bundle.py candidate.csv inputs.json --engine Example` with the standard library. See `test_bundle.py` for an executable example. Send only the 16 synthetic rows for a single engine and the matching `denominator-inputs.v1` JSON. Keep the CSV bytes unchanged during transfer. Input price files normalize CRLF to LF before hashing.
+
+The contract in `check_bundle.py` specifies zero fees and slippage, four future bars, 6% barriers, strict positive wins, no end liquidation and zero-based signal and cutoff offsets. Export these fields from the actual adapter configuration. Never label a run with different rules as matching. Use `check_ledger.py` directly to explore other policies.
+
+Exit 0 means all four windows match the recorded reference. Exit 1 means the trade comparison found a difference. Exit 2 means the files or settings were incompatible. The hashes check consistency only. They do not prove who ran an engine or whether it ran. This command performs no live engine runs.
