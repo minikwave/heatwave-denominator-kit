@@ -43,7 +43,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe compare.py --out results
 ```
 
-The initial installation downloads the dependencies. The comparison then runs offline. No credentials, broker account, or private checkout are required. Success prints `PASS: 28 comparisons, 112 trade observations; Heatwave=recorded`. A mismatch exits with a nonzero status. This makes the last command suitable for a CI test step.
+The initial installation downloads the dependencies. The comparison then runs offline. No credentials, broker account, or private checkout are required. Success prints `PASS: 35 comparisons, 140 trade observations; Heatwave=recorded`. A mismatch exits with a nonzero status. This makes the last command suitable for a CI test step.
 
 ## What runs
 
@@ -78,3 +78,17 @@ The runner checks the three calculation files' fingerprints before importing the
 `results/summary.json` reports native winners, strictly profitable winners, breakeven count and the IDs in the denominator. On flat prices, Heatwave and Backtesting.py report zero native winners. Backtrader counts zero P&L as a win and reports four. `results/trades.csv` identifies the trades behind each ratio. The sample compares accounting rules for these fixtures and cannot establish strategy performance.
 
 [Backtrader TradeAnalyzer](https://github.com/mementum/backtrader/blob/master/backtrader/analyzers/tradeanalyzer.py) · [Backtesting.py 0.6.5](https://github.com/kernc/backtesting.py/tree/767746127e75dc1fe99bc72a3e75fe2637ceef60) · [GOOG fixture](https://github.com/kernc/backtesting.py/blob/767746127e75dc1fe99bc72a3e75fe2637ceef60/backtesting/test/GOOG.csv)
+
+### Inspect a fill from the price prefix
+
+`python check_ledger.py results/trades.csv --engine "Bar replay"` checks all 28 observations
+in the new benchmark against the saved Heatwave ledger. Run `python -m unittest -v test_replay`
+to change post-cutoff prices and exercise malformed clocks. The historical reference-run files
+keep their four original profiles.
+
+This small internal benchmark reads scheduled signals and price bars only. Each one-unit long
+enters at the signal close. The following four bars can hit a 6% barrier. For this fixture
+fills use the exact barrier price, time exits use the fourth close and fees and slippage are zero.
+Ambiguous double touches raise an error. An unfinished trade stays outside the denominator.
+A flat close counts only in the denominator. There is no forced liquidation. This calculation
+does not model gap fills or serve as independent third-party validation.

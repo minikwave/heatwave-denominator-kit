@@ -14,6 +14,7 @@ from backtesting.test import GOOG
 from backtrader_adapter import run_backtrader
 from engines import run_backtesting, run_heatwave
 from settings import ENTRIES
+from bar_replay import replay
 
 HERE = Path(__file__).resolve().parent
 WINDOWS = {"early_cut": 16, "cut": 17, "extended": 20}
@@ -106,6 +107,7 @@ def main():
             baseline = run_heatwave(frame) if args.heatwave else recorded(reference["heatwave"])
             engines = [
                 ("Heatwave", baseline, "heatwave"),
+                ("Bar replay", replay(full, last), "heatwave"),
                 ("Backtesting.py", run_backtesting(frame, False), "heatwave"),
                 ("Backtrader", run_backtrader(frame), "heatwave"),
                 ("Backtesting.py finalize", run_backtesting(frame, True), "finalize"),
