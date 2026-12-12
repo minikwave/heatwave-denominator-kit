@@ -92,3 +92,20 @@ fills use the exact barrier price, time exits use the fourth close and fees and 
 Ambiguous double touches raise an error. An unfinished trade stays outside the denominator.
 A flat close counts only in the denominator. There is no forced liquidation. This calculation
 does not model gap fills or serve as independent third-party validation.
+
+### Submit only redistributable synthetic rows
+
+Export one engine's 16 rows for the three controlled cutoffs and the flat control. Keep the
+trades.csv header. The default still requires all seven windows. Use these commands to compare
+membership twice and inspect the first affected trade in reference-file order.
+
+```sh
+python check_ledger.py synthetic.csv --engine External --synthetic
+python check_ledger.py synthetic.csv --engine External --synthetic --reference "Backtesting.py finalize"
+```
+
+Exit 0 means full agreement in the selected scope, 1 means differences, and 2 means invalid input.
+A strict engine that leaves incomplete positions open should differ from the finalized profile
+first on controlled / early_cut / D. With --flat-is-win the first win-only change is flat / A.
+Check scope, dataset, window, trade ID and the counted flags before comparing percentages.
+Do not submit a private engine, real account identifiers or market data with this example.

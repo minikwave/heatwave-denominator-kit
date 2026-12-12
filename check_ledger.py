@@ -55,9 +55,13 @@ def score(rows, group, include_flat):
     return {"included": sorted(closed), "winners": winners, "wins": len(winners), "counted": len(closed)}
 
 
-def compare(path, engine, reference="Heatwave", flat=False):
+def compare(path, engine, reference="Heatwave", flat=False, synthetic=False):
     actual = read(path, engine)
     expected = read(REFERENCE, reference)
+    if synthetic:
+        expected = {k: row for k, row in expected.items() if k[0] in {"controlled", "flat"}}
+        if len(expected) != 16 or len({k[:2] for k in expected}) != 4:
+            raise ValueError("incomplete synthetic reference")
     errors = []
     for key in sorted(expected.keys() - actual.keys()):
         errors.append(["missing", *key])
@@ -86,7 +90,29 @@ def compare(path, engine, reference="Heatwave", flat=False):
             if a[field] != b[field]:
                 errors.append([field, *group])
         windows.append({"dataset": group[0], "window": group[1], "expected": b, "actual": a})
-    return {"schema": "trade-ledger.v1", "engine": engine, "reference": reference,
+    # Show the earliest affected reference trade including membership-only differences.
+    first = None
+    by_trade = {}
+    for error in errors:
+        if len(error) == 4:
+            by_trade.setdefault(tuple(error[1:]), []).append(error[0])
+    for key, row in expected.items():
+        received = actual.get(key)
+        fields = by_trade.get(key, [])
+        if received:
+            a = received["counted"] and (received["pnl_pct"] > 0 or (flat and received["pnl_pct"] == 0))
+            b = row["counted"] and (row["pnl_pct"] > 0 or (reference == "Backtrader" and row["pnl_pct"] == 0))
+            if a != b:
+                fields.append("win")
+        if fields:
+            first = {"dataset": key[0], "window": key[1], "trade": key[2], "fields": fields,
+                     "end": row["end"], "expected_counted": row["counted"],
+                     "actual_counted": received["counted"] if received else None}
+            break
+    if errors and not first:
+        first = {"fields": ["unexpected"]}
+    return {"schema": "trade-ledger.v1", "scope": "synthetic" if synthetic else "all",
+            "first_difference": first, "engine": engine, "reference": reference,
             "flat_counts_as_win": flat, "rows": len(actual), "windows": windows,
             "differences": errors, "passed": not errors}
 
@@ -97,9 +123,10 @@ def main():
     p.add_argument("--engine", required=True, help="Exact value of the engine column")
     p.add_argument("--reference", choices=PROFILES, default="Heatwave")
     p.add_argument("--flat-is-win", action="store_true")
+    p.add_argument("--synthetic", action="store_true", help="Require precisely the 16 controlled and flat rows")
     args = p.parse_args()
     try:
-        report = compare(args.csv, args.engine, args.reference, args.flat_is_win)
+        report = compare(args.csv, args.engine, args.reference, args.flat_is_win, args.synthetic)
     except (OSError, csv.Error, ValueError, InvalidOperation) as exc:
         p.error(str(exc))
     print(json.dumps(report, indent=2))
