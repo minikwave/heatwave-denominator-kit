@@ -10,6 +10,21 @@ This kit checks which of four trades each engine includes in its win rate at a f
 
 Forced liquidation can change both counts. Backtrader's breakeven rule changes only the numerator. [All rule changes, including added trade IDs](reference-run/effects.csv) · [Trade ledger](reference-run/trades.csv)
 
+## Check a CSV in a minute
+
+Use Python 3.13 and only the standard library. This checks a ledger that already exists. The full broker rerun is below.
+
+```sh
+python check_ledger.py reference-run/trades.csv --engine Backtesting.py
+python -m unittest -v test_ledger
+```
+
+To try a new engine, use the same header as [trades.csv](reference-run/trades.csv) and include four trades A through D for each of the seven dataset/window pairs. Run `python check_ledger.py my.csv --engine MyEngine`. The default reference is recorded Heatwave with strictly positive wins. Use `--flat-is-win` for a candidate that counts zero P&L as a win. To match the recorded Backtrader convention, select `--reference Backtrader --flat-is-win`. Select `--reference "Backtesting.py finalize"` for the forced-close reference.
+
+The JSON output lists included and winning IDs under both rules. Compare by ID even if the rates match. Exit codes are 0 for agreement, 1 for differences and 2 for invalid input. The checker reconstructs counts from the trade ledger and the chosen rule. Validating an engine's own summary statistics still requires a native adapter.
+
+[Contribution guide](CONTRIBUTING.md) · [Open tasks](https://github.com/minikwave/heatwave-denominator-kit/issues/1)
+
 ## Run from a clean checkout
 
 Unzip the kit, open a terminal in its directory, and use Python 3.13. On Linux or macOS run the following commands.
