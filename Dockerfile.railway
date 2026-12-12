@@ -4,9 +4,11 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 ARG RAILWAY_GIT_COMMIT_SHA
-RUN python -m unittest -v test_ledger && python compare.py --out results && \
+RUN python -m unittest -v test_ledger test_replay && python compare.py --out results && \
     python check_ledger.py results/trades.csv --engine Backtesting.py > /tmp/match && \
     python -c 'import json; d=json.load(open("/tmp/match")); assert d["passed"] and d["rows"] == 28 and len(d["windows"]) == 7' && \
+    python check_ledger.py results/trades.csv --engine "Bar replay" > /tmp/replay && \
+    python -c 'import json; d=json.load(open("/tmp/replay")); assert d["passed"] and d["rows"] == 28 and len(d["windows"]) == 7' && \
     (python check_ledger.py results/trades.csv --engine "Backtesting.py finalize" > /tmp/diff; test "$?" = 1) && \
     echo "ledger PASS 28 rows, 7 windows, forced liquidation distinguished" && \
     printf 'trade-kit PASS %s\n' "$RAILWAY_GIT_COMMIT_SHA" > /passed
