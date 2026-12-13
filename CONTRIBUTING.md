@@ -9,3 +9,26 @@ Start with [the independent replay checklist](https://github.com/minikwave/heatw
 5. Include the engine version, accounting rule, invocation and first divergent dataset, window and trade in the PR. Have someone else reproduce it. Use redistributable synthetic data and no credentials, private source or account records.
 
 The public kit replays a recorded Heatwave baseline by default. It does not submit orders. These samples cannot establish a strategy's performance.
+
+## Synthetic preview
+
+The proposed tag is `synthetic-v0.1.0-rc.1`. It identifies the synthetic subset.
+The preview does not attest to a published tag or a completed independent review.
+Build from the proposed commit in a clean checkout.
+
+```sh
+python -B -m unittest -v test_bundle test_ledger test_portable
+python -B release_candidate.py --build synthetic-v0.1.0-rc.1.zip
+python -B release_candidate.py --verify synthetic-v0.1.0-rc.1.zip
+```
+
+Verification compares the entire ZIP with a local rebuild without opening any
+member. Use an independently trusted checkout. The script prints the SHA-256.
+Review the allowlist, normalized text, pinned prices and recorded-row digest.
+Read PORTABLE.md for compatibility, the data source and the accounting assumptions.
+
+Before tagging, collect a second person's replay, inspect the candidate commit
+and license, compare the Windows and Linux digests and confirm an unused tag name.
+Record the exact commit, digest and reviewer notes with the release.
+Distribute the explicit preview ZIP. Repository source archives include additional
+profiles and recorded outputs outside this preview's scope.

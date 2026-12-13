@@ -10,6 +10,12 @@ This kit checks which of four trades each engine includes in its win rate at a f
 
 Forced liquidation can change both counts. Backtrader's breakeven rule changes only the numerator. [All rule changes, including added trade IDs](reference-run/effects.csv) · [Trade ledger](reference-run/trades.csv)
 
+## Synthetic preview for a second reviewer
+
+Run `python -B demo.py` to recalculate the four synthetic windows using Python 3.12 or 3.13.
+[Portable guide and known results](PORTABLE.md) · [Release checklist](CONTRIBUTING.md#synthetic-preview).
+The preview uses only standard-library modules and excludes market data.
+
 ## Check a CSV in a minute
 
 Use Python 3.13 and only the standard library. This checks a ledger that already exists. The full broker rerun is below.

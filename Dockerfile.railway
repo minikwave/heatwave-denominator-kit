@@ -4,7 +4,10 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 ARG RAILWAY_GIT_COMMIT_SHA
-RUN python -m unittest -v test_ledger test_replay test_bundle && python compare.py --out results && \
+RUN python -m unittest -v test_ledger test_replay test_bundle test_portable && \
+    python release_candidate.py --build /tmp/preview.zip && \
+    python release_candidate.py --verify /tmp/preview.zip && \
+    python compare.py --out results && \
     python check_ledger.py results/trades.csv --engine Backtesting.py > /tmp/match && \
     python -c 'import json; d=json.load(open("/tmp/match")); assert d["passed"] and d["rows"] == 28 and len(d["windows"]) == 7' && \
     python check_ledger.py results/trades.csv --engine "Bar replay" > /tmp/replay && \
